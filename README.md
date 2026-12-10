@@ -4,19 +4,9 @@
 
 ## From there, open up http://localhost:8000 anywhere and the website will load and open.
 
-It is your responsibility to read through this assignment content. Explanations of the process have been covered Module 1. If you need clarification, you must seek guidance early. 
+This repository is a website that I created using HTML, PHP, JavaScript, JSON and CSS. It is a demonstration of a pet shelter website where you are able to view, search, adopt and ask questions about different pets that are present in the shelter. I made a contact form, an admin portal with a login, my own styling on the website and more.
 
-This repository contains all the required information for the COMP1103 major project assignments. This repository will be used for the following assessments:
-| Part | Repo Location | Weighting | Due Date |
-| --- | :--- | :---: | :--- |
-| Report: UX Design Report | [src/a1/](src/a1/) | 30% | End of Module 6 |
-| Artefact Creation: Website Solution | [src/a2/](src/a2/) | 30% | End of Module 10 |
-| Report: UX Evaluation | [src/a3/](src/a3/) | 20% | End of Module 12 |
-
-The use of this repository is intended to emulate real world development processes. You will be required to effectively use git commands to add your work to the repo.
-
-> [!CAUTION]
-> As soon as you are uncertain, you should seek help from the teaching staff to understand your role and the requirements for the contribution process.
+All locations and pets are fictional.
 
 ## Contents of the Project repo
 
