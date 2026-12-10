@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="author" content="David Matic - mati0046" />
+  <meta name="author" content="David M" />
   <meta name="description" content="Happy Paws Animal Shelter Feedback Page" />
 
   <title>Happy Paws - Feedback</title>

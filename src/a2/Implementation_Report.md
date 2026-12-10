@@ -1,5 +1,5 @@
 # Implementation Report: Happy Paws Animal Shelter
-**Author:** David Matic (mati0046)  
+**Author:** David M 
 **Date:** May 2026  
 **Directory:** project-docs/src/A2/
 
