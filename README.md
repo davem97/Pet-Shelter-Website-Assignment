@@ -10,7 +10,7 @@ All locations and pets are fictional.
 
 ## Website Showcase
 
-Visit the [official website](YOUR_WEBSITE_URL) for documentation, demonstrations, features and release updates.
+Visit the official website with the steps above to view it in its entirety. 
 
 <p align="center">
   <img src="screenshots/homepage.png" width="48%" alt="Homepage">
