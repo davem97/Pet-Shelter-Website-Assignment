@@ -1,8 +1,8 @@
 # COMP1103 Project Repo
 
-**To run this website, open the terminal in VS Code, enter the command: php -S localhost:8000
+## To run this website, open the terminal in VS Code, enter the command: php -S localhost:8000
 
-From there, open up http://localhost:8000 anywhere and the website will load and open.**
+## From there, open up http://localhost:8000 anywhere and the website will load and open.
 
 It is your responsibility to read through this assignment content. Explanations of the process have been covered Module 1. If you need clarification, you must seek guidance early. 
 
