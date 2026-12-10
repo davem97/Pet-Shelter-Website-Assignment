@@ -10,7 +10,7 @@ All locations and pets are fictional.
 
 ## Contents of the Project repo
 
-The project repo is the location where all the content for the pet shelter website will be stored.  All work is assessabled in the `src` folder. The project repo contains the following directories:
+The project repo is the location where all the content for the pet shelter website is stored. All work is assessabled in the `src` folder. The project repo contains the following directories:
 
 ```
 COMP1103-repo
